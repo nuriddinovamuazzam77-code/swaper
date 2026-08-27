@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Swiper</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Підключення внешнего CSS файла -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ambient Dynamic Blur -->
+    <div class="ambient-bg" id="ambientBg"></div>
+
+    <!-- Main Swiper Widget Container -->
+    <div class="swiper-app">
+
+        <!-- Swiper Stage (Draggable Area) -->
+        <div class="swiper-stage" id="swiperStage">
+            <div class="swiper-track" id="swiperTrack">
+                <!-- Slides will be rendered dynamically via JavaScript -->
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="nav-btn prev" id="prevBtn" aria-label="Previous Slide">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button class="nav-btn next" id="nextBtn" aria-label="Next Slide">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Controls & Pagination Footer -->
+        <div class="controls-bar">
+
+            <!-- Counter -->
+            <div class="counter-box">
+                <span class="counter-current" id="counterCurrent">01</span>
+                <span class="counter-divider">/</span>
+                <span class="counter-total" id="counterTotal">04</span>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="pagination-container" id="paginationContainer"></div>
+
+            <!-- Autoplay Toggle -->
+            <button class="autoplay-btn active" id="autoplayBtn">
+                <i class="fa-solid fa-pause" id="autoplayIcon"></i>
+                <span>Автовоспроизведение</span>
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Подключение внешнего JS файла -->
+    <script type="module" src="./script.js"></script>
+
+</body>
+</html>
